@@ -2,14 +2,6 @@
 
 A simple and modern to-do list application built using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
 
-## What it does
-
-This application allows you to keep track of your tasks. You can:
-* Add a new task to your list.
-* View all of your current tasks.
-* Mark a task as "complete".
-* Delete a task you no longer need.
-
 ## Tech Stack
 
 * **MongoDB**: The database used to store your tasks.
@@ -19,35 +11,6 @@ This application allows you to keep track of your tasks. You can:
 
 ## Directory Structure
 
-2025201036
-Of course. Here is the updated README.md file, now including the directory structures for both the frontend and backend, ready for you to copy and paste.
-
-Markdown
-
-# MERN To-Do List App
-
-A simple and modern to-do list application built using the MERN stack (MongoDB, Express.js, React.js, and Node.js).
-
-## What it does
-
-This application allows you to keep track of your tasks. You can:
-* Add a new task to your list.
-* View all of your current tasks.
-* Mark a task as "complete".
-* Delete a task you no longer need.
-
-## Tech Stack
-
-* **MongoDB**: The database used to store your tasks.
-* **Express.js**: The backend framework that handles requests from the frontend.
-* **React.js**: The frontend library used to build the user interface.
-* **Node.js**: The environment that runs the backend server code.
-
-## Project Structure
-
-Here is an overview of the project's folder structure.
-
-### Backend Structure
 2025201036
 |___backend/
     ├── controllers/
@@ -70,6 +33,22 @@ Here is an overview of the project's folder structure.
     │   ├── index.css           # Global styles
     │   └── main.jsx            # React entry point
     └── package.json
+
+
+
+## What it does
+
+This application allows you to keep track of your tasks. You can:
+* Add a new task to your list.
+* View all of your current tasks.
+* Mark a task as "complete".
+* Delete a task you no longer need.
+
+
+## Project Structure
+
+Here is an overview of the project's folder structure.
+
 
 ## Prerequisites
 
@@ -127,7 +106,7 @@ This will start the user interface that you see and interact with in your browse
 ## How to Use the App
 
 Once both the backend and frontend are running:
-1.  Your browser will show the to-do list.
+1.  Browser will show the to-do list.
 2.  Type a task into the input box and click "Add To-Do".
 3.  Click the checkbox next to a task to mark it as complete.
 4.  Click the "Delete" button to remove a task.
